@@ -21,7 +21,5 @@ This is a beginner-level Python project based on the Rock Paper Scissor game.
 python rock_paper_scissor.py
 ```
 
-## Author
 
-Anubhav Shukla
 
